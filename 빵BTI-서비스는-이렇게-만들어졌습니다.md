@@ -19,6 +19,7 @@
 <br>
 
 # 빵집 리뷰 데이터 수집
+### '서울 000 맛집'(e.g. 서울 까눌레 맛집)으로 검색하여 네이버 플레이스 영수증 리뷰 500개 이상인 인기 맛집만을 선별
 ![65b45c87c3a848b7e91a64e9029a6091LqSeid3od7AR96Zt-13](https://user-images.githubusercontent.com/109575863/203265370-394802fe-5faa-445c-ad2a-b65a635a1116.jpeg)
 
 <br>
