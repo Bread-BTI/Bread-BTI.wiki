@@ -29,8 +29,8 @@
 ### 파이썬 kiwi 형태소 분석기를 활용해 텍스트분석
 ![65b45c87c3a848b7e91a64e9029a6091LqSeid3od7AR96Zt-17](https://user-images.githubusercontent.com/109575863/203265646-a3daf3a1-e882-4af9-9714-f6a476546681.jpeg)
 ![65b45c87c3a848b7e91a64e9029a6091LqSeid3od7AR96Zt-19](https://user-images.githubusercontent.com/109575863/203265680-9bfad40b-6d98-4a4d-8c2d-b6165866cae9.jpeg)
-![65b45c87c3a848b7e91a64e9029a6091LqSeid3od7AR96Zt-20](https://user-images.githubusercontent.com/109575863/203265707-5824d3b2-b582-4975-b6cf-4c98748d112a.jpeg)
 ### 계층군집화 - 완전연결방법으로 빵 종류 클러스터링
+![65b45c87c3a848b7e91a64e9029a6091LqSeid3od7AR96Zt-20](https://user-images.githubusercontent.com/109575863/203265707-5824d3b2-b582-4975-b6cf-4c98748d112a.jpeg)
 
 <br>
 
